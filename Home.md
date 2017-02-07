@@ -16,6 +16,10 @@ Note:  We  can   easily  constuct  Remoteserver  using  JDollar.
 JREE1.0 consists of  two programming  languages  they are  Wplus and OPLUS.
 
 
+Note:  Here  we use  only  OAK JAVA(JAVA7) P.L.Since  Jdk1.7,Jdk1.8,etc  source  code  can  easily  taken
+
+by using  JAD  Decompiler.
+
 
 
 WPLUS
