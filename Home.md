@@ -80,4 +80,4 @@ c) OPLUS Part3 (simillar  to JDOLLAR part3)
 
 
 
-Note:  Only  JAVA7(OAKJAVA)  professionals  are   selected   for  JREE1.0. 
+ Note:  it is  used  only  for   java/j2ee  professionals.
