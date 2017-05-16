@@ -79,7 +79,9 @@ c) OPLUS Part3 (simillar  to JDOLLAR part3)
 
 
 
+Note:  Only  JAVA7(OAKJAVA)  professionals  are   selected   for  JREE1.0. 
 
- Note:  it is  used  only  for   java/j2ee  professionals.
+note: Since  Jdk versions   fails  completly   in learnable   and   code  security
 
-note:  here only  Jdk1.8  or  Jdk1.7  or  Jdk1.9  is  used.
+so OAKJAVA  is  followed  ; but here   only oracle  database  is  focused.
+
